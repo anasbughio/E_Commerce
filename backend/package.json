@@ -4,8 +4,8 @@
   "main": "Server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start" :  "node Server.js",
-    "dev" : "nodemon Server.js"
+    "start": "node init && node Server.js",
+    "dev": "node init && nodemon Server.js"
   },
   "author": "",
   "license": "ISC",
